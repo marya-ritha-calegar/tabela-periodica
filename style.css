@@ -1,0 +1,130 @@
+
+body{
+    margin: 0;
+    background-color: rgb(248, 248, 248);
+}
+table {
+    width: 100%;
+    height: 100vh;
+}
+td{
+    height: 8vh;
+    width: 5%;
+}
+.elemento{
+    border: solid;
+    border-radius: 15%;
+}
+h2{
+    margin: 0;
+    align-items: center;
+    text-align: center;
+}
+.alinhamento{
+    text-align: center;
+   
+}
+.Hidrogenio{
+    background-color: rgb(5, 255, 5);
+}
+.C1{
+    background-color: rgba(255, 118, 182, 0.774) ;
+}
+.C2{
+    background-color: rgba(223, 27, 108, 0.685);
+}
+.MT{
+    background-color: rgba(202, 74, 214, 0.856);
+}
+.metal{
+    background-color: rgba(112, 121, 126, 0.671);
+}
+.semimetais{
+    background-color: rgba(14, 148, 108, 0.692);
+}
+.Nmetais{
+    background-color: rgba(89, 189, 23, 0.753);
+}
+.halogenicos{
+    background-color: rgba(146, 224, 255, 0.712);
+}
+.nobre{
+    background-color: rgba(16, 135, 190, 0.822);
+}
+.latanideos{
+    background-color: rgba(39, 163, 147, 0.644);
+}
+.actinideo{
+    background-color: rgb(211, 155, 164);
+}
+.legenda{
+    background-color: rgba(255, 118, 182, 0.774) ;
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}
+.legenda2{
+    background-color: rgba(223, 27, 108, 0.685);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}
+.legenda3{
+    background-color:rgba(202, 74, 214, 0.856);
+
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}
+.legenda4{
+    background-color:rgba(112, 121, 126, 0.671);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}
+.legenda5{
+    background-color: rgba(14, 148, 108, 0.692);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}
+.legenda6{
+    background-color:rgba(89, 189, 23, 0.753);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}.legenda7{
+    background-color: rgba(16, 135, 190, 0.822);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}.legenda8{
+    background-color: rgba(146, 224, 255, 0.712);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}
+.legenda9{
+    background-color: rgba(39, 163, 147, 0.644);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}.legenda10{
+    background-color: rgb(211, 155, 164);
+    width: 25px;
+    height: 25px;
+    border-radius: 15%;
+    margin-left: 60%;
+}
+
+
+
